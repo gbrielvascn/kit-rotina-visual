@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit Rotina Visual</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Baloo+2:wght@700;800&family=Luckiest+Guy&display=swap" rel="stylesheet">
+<style>
+/* VOICE    occasion: página de vendas calorosa, para pais cansados; clara e direta
+   IDEA     o próprio kit impresso: céu, nuvem, varal de cartões e gramado da capa
+   PICTURE  mockup do kit (capa + páginas) no primeiro ecrã
+   COLOUR   azul-céu #2E9FE6 domina, amarelo-sol #FFC928 apoia, verde #3DB54A só no botão; tinta azul-marinho
+   TYPE     Baloo 2 800 nos títulos + Atkinson Hyperlegible no texto
+   LAYOUT   laptop: título à esquerda e mockup grande à direita; celular: título, mockup, botão */
+:root{color-scheme:light;--sky:#2E9FE6;--sky2:#8FD6F7;--sun:#FFC928;--go:#3DB54A;--ink:#1C2B5A;--soft:#4a5577;--paper:#fff;--cream:#FFF8E7;--line:#E6E9F2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 'Atkinson Hyperlegible',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Baloo 2',system-ui,sans-serif;font-weight:800;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+img{max-width:100%;display:block}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.wrap{max-width:1140px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:14px 30px;border-radius:16px;background:var(--go);color:#fff;font:800 19px/1.2 'Baloo 2',sans-serif;text-decoration:none;border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--ink)}
+.btn:active{transform:translateY(5px);box-shadow:0 0 0 var(--ink)}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.small{font-size:14.5px;color:var(--soft)}
+h2{font-size:clamp(30px,4.2vw,46px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(180deg,#2E9FE6 0%,#5BC0F2 70%,#8FD6F7 100%);color:#fff;position:relative;overflow:hidden;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center;position:relative;z-index:2}
+.brand{font-family:'Luckiest Guy',sans-serif;font-size:22px;letter-spacing:.02em;color:#fff;text-shadow:0 2px 0 var(--ink);margin-bottom:26px}
+.hero h1{font-size:clamp(34px,4.6vw,54px);color:#fff;text-shadow:0 3px 0 rgba(28,43,90,.35)}
+.hero .lead{margin-top:18px;font-size:19px;color:#f2f9ff;max-width:34em}
+.hero .buy{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px}
+.price-mini{font-size:15px;color:#fff;line-height:1.35}
+.price-mini b{font-family:'Baloo 2';font-size:24px;display:block}
+.hero .pic{position:relative}
+.hero .pic img{width:100%;filter:drop-shadow(0 10px 0 rgba(28,43,90,.12))}
+.grass{height:90px;position:relative;margin-top:-30px;z-index:1}
+.grass::before,.grass::after{content:"";position:absolute;border-radius:50%;background:#5DBB46;top:0;height:220px}
+.grass::before{left:-15%;width:75%}
+.grass::after{right:-20%;width:85%;background:#4AA93A;top:10px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;padding:0;list-style:none;font-size:15px;color:#fff}
+.ticks li::before{content:"✓";font-weight:700;margin-right:6px;color:var(--sun)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:22px}.hero .pic{order:2}.hero .copy{display:contents}.brand{order:0;margin-bottom:0}.hero h1{order:1}.hero .lead{order:1;margin-top:-6px}.hero .pic{order:2}.hero .buy{order:3;margin-top:0}.ticks{order:4;margin-top:0}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div class="copy">
+      <div class="brand">Kit Rotina Visual</div>
+      <h1>Quando a criança sabe o que vem depois, o dia fica mais leve</h1>
+      <p class="lead">Quadros e cartões prontos para imprimir e organizar a rotina da criança autista em casa, do acordar ao dormir.</p>
+      <div class="buy">
+        <a class="btn" href="#oferta">Quero o kit</a>
+        <div class="price-mini">por apenas<b>R$ 27</b></div>
+      </div>
+      <ul class="ticks"><li>PDF para imprimir</li><li>Acesso na hora</li><li>4 bônus</li></ul>
+    </div>
+    <div class="pic"><img src="img/mockup.png" alt="Kit Rotina Visual impresso: capa, quadro da rotina da manhã e página de cartões" width="1100" height="907"></div>
+  </div>
+  <div class="grass"></div>
+</header>
+
+<style>
+.pain{background:#4AA93A;color:#fff;padding-top:8px}
+.pain h2{color:#fff;max-width:16em}
+.pains{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}
+.pains div{background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.28);border-radius:18px;padding:20px 22px;font-size:17.5px}
+.pains b{display:block;font-family:'Baloo 2';font-size:21px;margin-bottom:4px}
+.pain .turn{margin-top:30px;font-size:19px;max-width:40em}
+@media(max-width:640px){.pains{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pain">
+  <div class="wrap">
+    <h2>Se você vive alguma dessas cenas, este kit é para você</h2>
+    <div class="pains">
+      <div><b>A hora do banho vira uma batalha</b>Todo dia a mesma negociação, e todo dia o mesmo choro.</div>
+      <div><b>Sair de casa é um sufoco</b>Você repete dez vezes "calça o tênis" e mesmo assim chega atrasado.</div>
+      <div><b>Qualquer mudança vira crise</b>Basta o plano mudar um pouco para o dia inteiro desandar.</div>
+      <div><b>Você fala e parece que não chega</b>Explica com calma, explica de novo, e a criança continua perdida.</div>
+    </div>
+    <p class="turn">Não é falta de esforço seu. Muitas crianças autistas entendem muito melhor o que veem do que o que ouvem. Quando a rotina está desenhada na frente delas, o dia deixa de ser uma surpresa atrás da outra.</p>
+  </div>
+</section>
+
+<style>
+.why .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:48px;align-items:center}
+.why .page{border-radius:10px;box-shadow:0 2px 6px rgba(28,43,90,.12),0 18px 40px rgba(28,43,90,.16);transform:rotate(-2.5deg);max-width:360px;margin:0 auto}
+.why p{margin-top:16px;color:var(--soft)}
+.why ol{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:14px}
+.why li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.why li span{width:44px;height:44px;border-radius:50%;background:var(--sun);border:2.5px solid var(--ink);display:flex;align-items:center;justify-content:center;font:800 19px 'Baloo 2'}
+.why li b{display:block;font-family:'Baloo 2';font-size:20px}
+@media(max-width:820px){.why .wrap{grid-template-columns:minmax(0,1fr)}.why .page{max-width:240px}}
+</style>
+<section class="band why">
+  <div class="wrap">
+    <img class="page" src="img/rotina-manha.jpg" alt="Quadro Rotina da manhã com 6 passos ilustrados" width="700" height="990">
+    <div>
+      <h2>A rotina vira um desenho que a criança acompanha sozinha</h2>
+      <p>O quadro mostra cada passo do dia com figura e palavra. A criança olha, entende o que vem agora e marca quando termina. Você para de repetir as mesmas ordens e ela ganha autonomia.</p>
+      <ol>
+        <li><span>1</span><div><b>Imprima e plastifique</b>Uma vez só. Os quadros servem para todos os dias.</div></li>
+        <li><span>2</span><div><b>Monte junto com a criança</b>Escolha os cartões e cole no quadro com velcro.</div></li>
+        <li><span>3</span><div><b>Use no dia a dia</b>Ela marca cada passo feito. À noite, é só apagar e recomeçar.</div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.inside{background:var(--cream)}
+.inside .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+.inside .top p{color:var(--soft);max-width:30em}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 4px 18px;margin-top:8px;scrollbar-width:thin}
+.rail figure{flex:0 0 clamp(220px,24vw,270px);scroll-snap-align:start;margin:0}
+.rail img{width:100%;border-radius:8px;box-shadow:0 2px 6px rgba(28,43,90,.12),0 12px 26px rgba(28,43,90,.12);background:#fff}
+.rail figcaption{margin-top:12px;font-family:'Baloo 2';font-weight:800;font-size:18px;line-height:1.2}
+.rail figcaption span{display:block;font-family:'Atkinson Hyperlegible';font-weight:400;font-size:15px;color:var(--soft);margin-top:2px}
+.nav{display:flex;gap:10px}
+.nav button{width:48px;height:48px;border-radius:50%;border:2.5px solid var(--ink);background:#fff;color:var(--ink);font:800 22px/1 'Baloo 2';cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.nav button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.list div{background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15.5px}
+.list b{display:block;font-family:'Baloo 2';font-size:26px;line-height:1;color:var(--sky)}
+@media(max-width:820px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band inside" id="conteudo">
+  <div class="wrap">
+    <div class="top">
+      <div><h2>O que vem no kit</h2><p>16 páginas em A4, prontas para imprimir em casa ou na gráfica.</p></div>
+      <div class="nav"><button type="button" id="prev" aria-label="Anterior">‹</button><button type="button" id="next" aria-label="Próximo">›</button></div>
+    </div>
+    <div class="rail" id="rail"></div>
+    <div class="list">
+      <div><b>4</b>quadros de rotina prontos</div>
+      <div><b>3</b>quadros para montar</div>
+      <div><b>48</b>cartões em 7 categorias</div>
+      <div><b>63</b>fichas de "feito"</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.bonus .wrap>p{color:var(--soft);margin-top:12px;max-width:34em}
+.bgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:32px}
+.bcard{border:2.5px solid var(--ink);border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 5px 0 var(--ink);display:flex;flex-direction:column}
+.bcard img{width:100%;aspect-ratio:210/240;object-fit:cover;object-position:top}
+.bcard div{padding:16px 18px 20px;border-top:2.5px solid var(--ink);flex:1}
+.bcard b{font-family:'Baloo 2';font-size:20px;line-height:1.15;display:block}
+.bcard p{font-size:15.5px;color:var(--soft);margin-top:6px}
+.bcard .tag{display:inline-block;margin-top:10px;font:800 13.5px 'Baloo 2';background:var(--sun);border-radius:999px;padding:3px 12px}
+@media(max-width:960px){.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.bgrid{grid-template-columns:minmax(0,1fr)}.bcard img{aspect-ratio:4/3}}
+</style>
+<section class="band bonus">
+  <div class="wrap">
+    <h2>E ainda leva 4 bônus</h2>
+    <p>Materiais curtos para os momentos que mais pesam no dia a dia.</p>
+    <div class="bgrid">
+      <div class="bcard"><img src="img/bonus1-interno.jpg" alt="Quadro Para me acalmar, eu posso"><div><b>Cantinho da Calma</b><p>Termômetro das emoções e estratégias para a hora da crise.</p><span class="tag">Grátis com o kit</span></div></div>
+      <div class="bcard"><img src="img/bonus2-interno.jpg" alt="História social Vou cortar o cabelo"><div><b>Histórias Sociais</b><p>Cortar o cabelo, ir ao dentista e ir a uma festa, contados em quadrinhos.</p><span class="tag">Grátis com o kit</span></div></div>
+      <div class="bcard"><img src="img/bonus3-interno.jpg" alt="Quadro Minha semana de segunda a domingo"><div><b>Quadro da Semana</b><p>Escola, terapia, casa da vó: a semana inteira à vista.</p><span class="tag">Grátis com o kit</span></div></div>
+      <div class="bcard"><img src="img/bonus4-interno.jpg" alt="Tabela Minhas conquistas da semana"><div><b>Minhas Conquistas</b><p>Tabela de metas da semana e certificado "Eu consegui!".</p><span class="tag">Grátis com o kit</span></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.who{background:var(--cream)}
+.who .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.who .col{background:#fff;border-radius:20px;padding:28px 30px;border:2px solid var(--line)}
+.who h3{font-size:24px;margin-bottom:12px}
+.who ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.who li{padding-left:30px;position:relative}
+.who li::before{position:absolute;left:0;top:0;font-weight:700}
+.yes li::before{content:"✓";color:var(--go)}
+.no li::before{content:"✕";color:#D9534F}
+@media(max-width:720px){.who .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band who">
+  <div class="wrap">
+    <div class="col yes"><h3>É para você se</h3><ul>
+      <li>Tem em casa uma criança autista, com TDAH ou que precisa de mais previsibilidade</li>
+      <li>Quer menos briga nas transições do dia</li>
+      <li>Quer que a criança faça mais coisas com autonomia</li>
+      <li>Procura algo simples, que dá para começar hoje</li>
+    </ul></div>
+    <div class="col no"><h3>Não é para você se</h3><ul>
+      <li>Procura um tratamento: o kit apoia a rotina e não substitui terapia</li>
+      <li>Quer um material físico enviado pelo correio: o kit é digital, para imprimir</li>
+      <li>Não pretende usar o quadro todos os dias</li>
+    </ul></div>
+  </div>
+</section>
+
+<style>
+.offer{background:linear-gradient(180deg,#2E9FE6,#5BC0F2);}
+.box{max-width:640px;margin:0 auto;background:#fff;border:3px solid var(--ink);border-radius:28px;box-shadow:0 8px 0 var(--ink);padding:clamp(26px,4vw,44px);text-align:center}
+.box h2{font-size:clamp(28px,3.6vw,40px)}
+.box ul{list-style:none;margin:22px 0 0;padding:0;text-align:left;display:grid;gap:10px}
+.box li{display:flex;justify-content:space-between;gap:12px;border-bottom:1.5px dashed var(--line);padding-bottom:10px}
+.box li span:last-child{white-space:nowrap;color:var(--soft);font-size:15px}
+.box .price{margin-top:24px;font-family:'Baloo 2';font-weight:800;font-size:clamp(54px,9vw,72px);line-height:1;color:var(--ink)}
+.box .price small{font-size:22px;vertical-align:top;margin-right:4px}
+.box .once{color:var(--soft);margin-top:6px}
+.box .btn{width:100%;margin-top:22px;font-size:21px}
+.box .safe{margin-top:14px;font-size:14.5px;color:var(--soft)}
+</style>
+<section class="band offer" id="oferta">
+  <div class="box">
+    <h2>Leve o kit completo hoje</h2>
+    <ul>
+      <li><span>Kit Rotina Visual (16 páginas)</span><span>incluso</span></li>
+      <li><span>Bônus 1: Cantinho da Calma</span><span>grátis</span></li>
+      <li><span>Bônus 2: Histórias Sociais</span><span>grátis</span></li>
+      <li><span>Bônus 3: Quadro da Semana</span><span>grátis</span></li>
+      <li><span>Bônus 4: Minhas Conquistas</span><span>grátis</span></li>
+    </ul>
+    <div class="price"><small>R$</small>27</div>
+    <p class="once">pagamento único, sem mensalidade</p>
+    <a class="btn" id="checkout" href="#oferta">Quero meu kit agora</a>
+    <p class="safe">Pix ou cartão. Você recebe o acesso no e-mail logo depois do pagamento.</p>
+  </div>
+</section>
+
+<style>
+.guar .wrap{display:grid;grid-template-columns:150px minmax(0,1fr);gap:32px;align-items:center;max-width:860px}
+.seal{width:150px;height:150px;border-radius:50%;background:var(--sun);border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Baloo 2';font-weight:800;line-height:1}
+.seal b{font-size:54px}
+.seal span{font-size:16px}
+.guar p{margin-top:10px;color:var(--soft)}
+@media(max-width:600px){.guar .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}}
+</style>
+<section class="band guar">
+  <div class="wrap">
+    <div class="seal"><b>7</b><span>dias de garantia</span></div>
+    <div>
+      <h2>Teste por 7 dias sem risco</h2>
+      <p>Imprima, monte e use com a criança. Se dentro de 7 dias você achar que o kit não é para a sua família, é só pedir e devolvemos 100% do valor. Sem perguntas.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{background:var(--cream)}
+.faq .wrap{max-width:820px}
+.faq details{background:#fff;border:2px solid var(--line);border-radius:16px;margin-top:12px}
+.faq details:first-of-type{margin-top:28px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 54px 18px 22px;font-family:'Baloo 2';font-weight:800;font-size:19px;position:relative;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--sky)}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:3px solid var(--sky);outline-offset:2px;border-radius:14px}
+.faq details p{padding:0 22px 20px;color:var(--soft)}
+</style>
+<section class="band faq">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Como eu recebo o kit?</summary><p>Logo depois do pagamento, você recebe no e-mail o link para baixar os PDFs do kit e dos 4 bônus.</p></details>
+    <details><summary>Preciso de impressora?</summary><p>Não precisa ter em casa. Você pode imprimir em qualquer papelaria ou gráfica rápida. Recomendamos papel mais grosso (180 g) e plastificar ou cobrir com papel contact.</p></details>
+    <details><summary>Para qual idade serve?</summary><p>Para crianças pequenas que ainda estão aprendendo a seguir rotina, mais ou menos a partir dos 2 anos, e para qualquer criança que se beneficie de apoio visual.</p></details>
+    <details><summary>Serve só para crianças autistas?</summary><p>Não. Rotina visual ajuda crianças com TDAH, crianças que estão aprendendo a ler e qualquer criança que fica mais tranquila quando sabe o que vem depois.</p></details>
+    <details><summary>Vou ter que imprimir todo dia?</summary><p>Não. Plastificado, o quadro dura meses. A criança marca com caneta de quadro branco ou com as fichas de "feito", e à noite é só apagar e recomeçar.</p></details>
+    <details><summary>Posso imprimir mais de uma vez?</summary><p>Pode, quantas vezes precisar, para uso da sua família.</p></details>
+    <details><summary>O kit substitui a terapia?</summary><p>Não. O kit é um apoio para a rotina em casa e funciona muito bem junto com o acompanhamento de terapeutas e da escola.</p></details>
+  </div>
+</section>
+
+<style>
+.final{background:linear-gradient(180deg,#5BC0F2,#8FD6F7);text-align:center;position:relative;overflow:hidden;padding-bottom:150px}
+.final h2{max-width:15em;margin:0 auto;color:var(--ink)}
+.final p{margin:14px auto 0;max-width:32em;color:#22325f}
+.final .btn{margin-top:26px}
+.final .grass2{position:absolute;left:0;right:0;bottom:0;height:120px}
+.final .grass2::before,.final .grass2::after{content:"";position:absolute;border-radius:50%;top:0;height:260px}
+.final .grass2::before{left:-10%;width:70%;background:#5DBB46}
+.final .grass2::after{right:-15%;width:80%;background:#4AA93A;top:14px}
+footer{background:#4AA93A;color:#eaf7e6;text-align:center;padding:0 18px 28px;font-size:14px}
+</style>
+<section class="band final">
+  <h2>Comece amanhã de manhã com um dia mais previsível</h2>
+  <p>Kit completo e 4 bônus por R$ 27, com garantia de 7 dias.</p>
+  <a class="btn" href="#oferta">Quero o Kit Rotina Visual</a>
+  <div class="grass2"></div>
+</section>
+<footer>Kit Rotina Visual. Material de apoio para a rotina em casa, não substitui o acompanhamento com profissionais de saúde e educação.</footer>
+
+<script>
+{
+  const CHECKOUT = '';
+  const pages = [
+    ['capa','Capa',''],
+    ['rotina-manha','Rotina da manhã','Também da tarde, da noite e lavar as mãos'],
+    ['primeiro-depois','Primeiro e depois','Para as transições do dia'],
+    ['minha-rotina','Minha rotina','Quadro em branco para montar'],
+    ['emocoes','Como estou me sentindo?','8 emoções para nomear'],
+    ['cartoes','48 cartões','Manhã, escola, comida, brincar, noite, pedidos e emoções'],
+    ['fichas','Fichas de feito','Para marcar cada passo'],
+    ['etiquetas','Etiquetas','Envelopes "Acabou!" e "Meus cartões"']
+  ];
+  const rail = document.getElementById('rail');
+  rail.innerHTML = pages.map(([f,t,s]) => `<figure><img src="img/${f}.jpg" alt="${t}" width="700" height="990" loading="lazy"><figcaption>${t}${s ? `<span>${s}</span>` : ''}</figcaption></figure>`).join('');
+  const step = d => { const w = rail.querySelector('figure').getBoundingClientRect().width + 20; rail.scrollBy({left: d * w, behavior: 'smooth'}); };
+  document.getElementById('prev').addEventListener('click', () => step(-1));
+  document.getElementById('next').addEventListener('click', () => step(1));
+  rail.tabIndex = 0;
+  rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+  if (CHECKOUT) document.getElementById('checkout').href = CHECKOUT;
+}
+</script>
+</body>
+</html>
