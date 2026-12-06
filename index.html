@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kit Rotina Visual</title>
+<link rel="icon" href="img/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Baloo+2:wght@700;800&family=Luckiest+Guy&display=swap" rel="stylesheet">
@@ -37,7 +38,7 @@ h2{font-size:clamp(30px,4.2vw,46px)}
 <style>
 .hero{background:linear-gradient(180deg,#2E9FE6 0%,#5BC0F2 70%,#8FD6F7 100%);color:#fff;position:relative;overflow:hidden;padding-bottom:0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center;position:relative;z-index:2}
-.brand{font-family:'Luckiest Guy',sans-serif;font-size:22px;letter-spacing:.02em;color:#fff;text-shadow:0 2px 0 var(--ink);margin-bottom:26px}
+.brand{width:230px;height:auto;margin-bottom:22px}
 .hero h1{font-size:clamp(34px,4.6vw,54px);color:#fff;text-shadow:0 3px 0 rgba(28,43,90,.35)}
 .hero .lead{margin-top:18px;font-size:19px;color:#f2f9ff;max-width:34em}
 .hero .buy{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px}
@@ -56,7 +57,7 @@ h2{font-size:clamp(30px,4.2vw,46px)}
 <header class="band hero">
   <div class="wrap">
     <div class="copy">
-      <div class="brand">Kit Rotina Visual</div>
+      <img class="brand" src="img/logo.png" alt="Kit Rotina Visual" width="560" height="257">
       <h1>Quando a criança sabe o que vem depois, o dia fica mais leve</h1>
       <p class="lead">Quadros e cartões prontos para imprimir e organizar a rotina da criança autista em casa, do acordar ao dormir.</p>
       <div class="buy">
@@ -158,7 +159,7 @@ h2{font-size:clamp(30px,4.2vw,46px)}
 .bcard div{padding:16px 18px 20px;border-top:2.5px solid var(--ink);flex:1}
 .bcard b{font-family:'Baloo 2';font-size:20px;line-height:1.15;display:block}
 .bcard p{font-size:15.5px;color:var(--soft);margin-top:6px}
-.bcard .tag{display:inline-block;margin-top:10px;font:800 13.5px 'Baloo 2';background:var(--sun);border-radius:999px;padding:3px 12px}
+.bcard .tag{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font:800 14px/1 'Baloo 2';color:#2b8a3e}.bcard .tag::before{content:'';width:18px;height:18px;border-radius:50%;background:var(--go) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.5 2.5L13 6.5' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
 @media(max-width:960px) and (min-width:601px){.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.bgrid{grid-template-columns:minmax(0,1fr);gap:16px}.bcard{flex-direction:row;align-items:stretch}.bcard img{width:118px;flex:none;aspect-ratio:auto;object-fit:contain;object-position:center;background:#f4f6fb;padding:10px}.bcard div{border-top:0;border-left:2.5px solid var(--ink);padding:14px 16px}.bcard b{font-size:19px}.bcard p{font-size:15px}}
 </style>
@@ -234,16 +235,24 @@ h2{font-size:clamp(30px,4.2vw,46px)}
 </section>
 
 <style>
-.guar .wrap{display:grid;grid-template-columns:150px minmax(0,1fr);gap:32px;align-items:center;max-width:860px}
-.seal{width:150px;height:150px;border-radius:50%;background:var(--sun);border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Baloo 2';font-weight:800;line-height:1}
-.seal b{font-size:54px}
-.seal span{font-size:16px}
+.guar .wrap{display:grid;grid-template-columns:170px minmax(0,1fr);gap:32px;align-items:center;max-width:860px}
+.seal{width:170px;height:auto;display:block}
 .guar p{margin-top:10px;color:var(--soft)}
 @media(max-width:600px){.guar .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}}
 </style>
 <section class="band guar">
   <div class="wrap">
-    <div class="seal"><b>7</b><span>dias de garantia</span></div>
+    <svg class="seal" viewBox="0 0 200 215" role="img" aria-label="Selo de 7 dias de garantia">
+<path d="M100.0,8.0 111.4,20.8 125.9,11.7 133.2,27.2 149.7,22.6 152.4,39.5 169.5,39.8 167.3,56.7 183.7,61.8 176.8,77.5 191.1,86.9 180.0,100.0 191.1,113.1 176.8,122.5 183.7,138.2 167.3,143.3 169.5,160.2 152.4,160.5 149.7,177.4 133.2,172.8 125.9,188.3 111.4,179.2 100.0,192.0 88.6,179.2 74.1,188.3 66.8,172.8 50.3,177.4 47.6,160.5 30.5,160.2 32.7,143.3 16.3,138.2 23.2,122.5 8.9,113.1 20.0,100.0 8.9,86.9 23.2,77.5 16.3,61.8 32.7,56.7 30.5,39.8 47.6,39.5 50.3,22.6 66.8,27.2 74.1,11.7 88.6,20.8Z" transform="translate(0,6)" fill="#1C2B5A" stroke="#1C2B5A" stroke-width="6" stroke-linejoin="round"/>
+<path d="M100.0,8.0 111.4,20.8 125.9,11.7 133.2,27.2 149.7,22.6 152.4,39.5 169.5,39.8 167.3,56.7 183.7,61.8 176.8,77.5 191.1,86.9 180.0,100.0 191.1,113.1 176.8,122.5 183.7,138.2 167.3,143.3 169.5,160.2 152.4,160.5 149.7,177.4 133.2,172.8 125.9,188.3 111.4,179.2 100.0,192.0 88.6,179.2 74.1,188.3 66.8,172.8 50.3,177.4 47.6,160.5 30.5,160.2 32.7,143.3 16.3,138.2 23.2,122.5 8.9,113.1 20.0,100.0 8.9,86.9 23.2,77.5 16.3,61.8 32.7,56.7 30.5,39.8 47.6,39.5 50.3,22.6 66.8,27.2 74.1,11.7 88.6,20.8Z" fill="#FFC928" stroke="#1C2B5A" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="100" cy="100" r="62" fill="#fff" stroke="#1C2B5A" stroke-width="5"/>
+<circle cx="100" cy="100" r="53" fill="none" stroke="#FFC928" stroke-width="3" stroke-dasharray="5 5"/>
+<text x="100" y="112" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="70" fill="#1C2B5A">7</text>
+<text x="100" y="135" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="19" fill="#1C2B5A" letter-spacing="1">DIAS</text>
+<path d="M14 160 h172 l-10 18 l10 18 h-172 l10 -18z" transform="translate(0,4)" fill="#1C2B5A"/>
+<path d="M14 160 h172 l-10 18 l10 18 h-172 l10 -18z" fill="#E8483B" stroke="#1C2B5A" stroke-width="4" stroke-linejoin="round"/>
+<text x="100" y="185" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="19" fill="#fff" letter-spacing="1.5">GARANTIA</text>
+</svg>
     <div>
       <h2>Teste por 7 dias sem risco</h2>
       <p>Imprima, monte e use com a criança. Se dentro de 7 dias você achar que o kit não é para a sua família, é só pedir e devolvemos 100% do valor. Sem perguntas.</p>
@@ -288,6 +297,7 @@ h2{font-size:clamp(30px,4.2vw,46px)}
 footer{background:#4AA93A;color:#eaf7e6;text-align:center;padding:0 18px 28px;font-size:14px}
 </style>
 <section class="band final">
+  <img src="img/logo.png" alt="" width="560" height="257" style="width:200px;height:auto;margin:0 auto 18px">
   <h2>Comece amanhã de manhã com um dia mais previsível</h2>
   <p>Kit completo e 4 bônus por R$ 27, com garantia de 7 dias.</p>
   <a class="btn" href="#oferta">Quero o Kit Rotina Visual</a>
