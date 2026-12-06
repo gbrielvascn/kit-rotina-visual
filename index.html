@@ -32,6 +32,11 @@ img{max-width:100%;height:auto;display:block}
 h2{font-size:clamp(30px,4.2vw,46px)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1516594860363764');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Kit Rotina Visual',value:27,currency:'BRL'});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1516594860363764&ev=PageView&noscript=1"/></noscript>
 </head>
 <body>
 
@@ -316,7 +321,7 @@ footer{background:#2E7D34;color:#fff;text-align:center;padding:0 18px 28px;font-
 <div class="bar" id="bar"><span>Kit + 4 bônus<b>R$ 27</b></span><a class="btn" href="#oferta">Quero o kit</a></div>
 <script>
 {
-  const CHECKOUT = '';
+  const CHECKOUT = 'https://pay.kirvano.com/8e24f711-dd5f-4874-9a45-ce1cb06fb87a';
   const pages = [
     ['capa','Capa',''],
     ['rotina-manha','Rotina da manhã','Também da tarde, da noite e lavar as mãos'],
@@ -334,7 +339,12 @@ footer{background:#2E7D34;color:#fff;text-align:center;padding:0 18px 28px;font-
   document.getElementById('next').addEventListener('click', () => step(1));
   rail.tabIndex = 0;
   rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
-  if (CHECKOUT) document.getElementById('checkout').href = CHECKOUT;
+  if (CHECKOUT) {
+    const q = new URLSearchParams(location.search), keep = new URLSearchParams();
+    for (const [k, v] of q) if (/^(utm_|src$|sck$|fbclid$)/.test(k)) keep.set(k, v);
+    const url = CHECKOUT + (keep.toString() ? '?' + keep : '');
+    document.querySelectorAll('a.btn').forEach(a => { a.href = url; });
+  }
   const bar = document.getElementById('bar');
   const heroEl = document.querySelector('.hero'), offerEl = document.getElementById('oferta');
   let heroIn = true, offerIn = false;
